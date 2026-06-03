@@ -1,0 +1,170 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(2, 226, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color:aliceblue;
+    text-align: justify;
+}
+
+main{
+    border-radius: 5px;
+
+    max-width: 1200px;
+    width: 80%;
+
+    margin: auto;
+    padding: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "head head head head"
+        "nav nav nav nav"
+        "asi art art art"
+        "feet feet feet feet";
+    background-color: rgb(228, 13, 13);
+}
+
+
+header{
+    grid-area: head;
+    background-color: rgba(8, 236, 0, 0.829);
+    border-radius: 10px 10px 0 0;
+    margin: 10px;
+}
+
+h1{
+    text-align: justify;
+}
+
+h2{
+    font-weight: lighter;
+    color: grey;
+    text-decoration: underline;
+    padding-top: 20px;
+}
+
+h3{
+    font-weight: bold;
+    color: grey;
+    text-decoration: underline;
+    padding-top: 20px;
+}
+
+nav{
+    grid-area: nav;
+    background-color: rgb(255, 32, 218);
+    margin: 10px;
+
+}
+
+
+
+nav li{
+    list-style-type: none;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+
+}
+
+nav li:hover{
+    background-color: rgb(255, 255, 101);
+
+}
+
+nav ul{
+    justify-content: center;
+    padding: 0;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+aside{
+    grid-area: asi;
+    padding: 10px;
+    margin: 10px;
+    background-color: rgba(169, 247, 26, 0.418);
+}
+
+aside h3{
+    text-align: left;
+    font-style: italic;
+}
+
+
+
+article{
+    grid-area: art;
+    padding: 10px;
+    margin: 10px;
+}
+
+article img{
+
+    max-width: 100%;
+    padding: 5px;
+    border: 1px solid grey;
+    border-radius: 5px;
+}
+
+.kepecskek{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.kepecskek h2{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer{
+    grid-area: feet;
+    background-color: rgb(36, 17, 207);
+    border-radius: 0 0 10px 10px ;
+    padding: 15px;
+    text-align: center;
+}
+
+
+@media (max-width: 600px) {
+
+main {
+grid-template-columns: 1fr;
+grid-template-areas:
+"head"
+"nav"
+"art"
+"asi"
+"feet"
+}
+
+p{
+    font-size: calc(10px + 2vw);
+    text-align: justify;
+}
+
+.kepecskek{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+nav ul{
+    grid-template-columns: 1fr;
+}
+
+body{
+    max-width: 100%;
+}
+}
